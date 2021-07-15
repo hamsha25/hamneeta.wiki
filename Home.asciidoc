@@ -1,0 +1,13 @@
+****Welcome to the hamneeta wiki!****
+# hello how are you
+# hai come to us
+### welcome
+
+grocery items
+slno|name|quantity|
+1   |coconut|4|
+2   |seeds   |5|
+3    |dal     |1|
+
+***
+g
